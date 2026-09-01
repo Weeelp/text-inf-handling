@@ -1,4 +1,4 @@
-package org.infHandling.reader.impl;
+package org.handling.reader.impl;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -6,8 +6,8 @@ import java.nio.file.InvalidPathException;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 
-import org.infHandling.exception.HandlingException;
-import org.infHandling.reader.TextReader;
+import org.handling.exception.HandlingException;
+import org.handling.reader.TextReader;
 
 public class TextReaderImpl implements TextReader {
   private final String filePath;

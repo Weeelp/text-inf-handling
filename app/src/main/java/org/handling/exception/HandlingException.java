@@ -1,4 +1,4 @@
-package org.infHandling.exception;
+package org.handling.exception;
 
 public class HandlingException extends Exception {
   public HandlingException(String e, Throwable cause){

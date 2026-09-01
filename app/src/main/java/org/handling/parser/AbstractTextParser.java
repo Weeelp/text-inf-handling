@@ -1,7 +1,6 @@
-package org.infHandling.parser;
+package org.handling.parser;
 
-import org.infHandling.composite.TextComponent;
-import org.infHandling.exception.HandlingException;
+import org.handling.composite.TextComponent;
 
 public abstract class AbstractTextParser implements TextParser {
   protected TextParser nextParser;
@@ -12,5 +11,5 @@ public abstract class AbstractTextParser implements TextParser {
   }
 
   @Override
-    public abstract TextComponent parse(String text) throws HandlingException;
+    public abstract TextComponent parse(String text);
 }

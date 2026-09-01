@@ -1,4 +1,4 @@
-package org.infHandling.composite;
+package org.handling.composite;
 
 public enum TextComponentType {
   TEXT,

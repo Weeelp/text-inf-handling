@@ -1,19 +1,15 @@
-package org.infHandling.parser.impl;
+package org.handling.parser.impl;
 
-import org.infHandling.composite.TextComponent;
-import org.infHandling.composite.TextComponentType;
-import org.infHandling.composite.impl.SymbolLeaf;
-import org.infHandling.composite.impl.TextComposite;
-import org.infHandling.exception.HandlingException;
-import org.infHandling.parser.AbstractTextParser;
+import org.handling.composite.TextComponent;
+import org.handling.composite.TextComponentType;
+import org.handling.composite.impl.SymbolLeaf;
+import org.handling.composite.impl.TextComposite;
+import org.handling.parser.AbstractTextParser;
 
 public class LexemeParserImpl extends AbstractTextParser {
 
   @Override
-  public TextComponent parse(String lexeme) throws HandlingException {
-    if(lexeme == null) {
-      throw new HandlingException("Lexeme for parsing cannot be null");
-    }
+  public TextComponent parse(String lexeme) {
     TextComponent textComponent = new TextComposite(TextComponentType.LEXEME);
      
     for (int i = 0; i < lexeme.length(); i++) {

@@ -1,12 +1,12 @@
-package org.infHandling.service;
+package org.handling.service;
 
 import java.util.List;
 
-import org.infHandling.composite.TextComponent;
-import org.infHandling.exception.HandlingException;
+import org.handling.composite.TextComponent;
+import org.handling.exception.HandlingException;
 
 public interface TextService {
-  TextComponent parseText(String text) throws HandlingException;
+  TextComponent parseText(String text);
 
   int countLetters(TextComponent text) throws HandlingException;
 

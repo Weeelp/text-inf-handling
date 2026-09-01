@@ -1,9 +1,9 @@
-package org.infHandling.composite.impl;
+package org.handling.composite.impl;
 
 import java.util.List;
 
-import org.infHandling.composite.TextComponent;
-import org.infHandling.composite.TextComponentType;
+import org.handling.composite.TextComponent;
+import org.handling.composite.TextComponentType;
 
 public class SymbolLeaf implements TextComponent {
   public final char value;
@@ -17,7 +17,9 @@ public class SymbolLeaf implements TextComponent {
   public char getValue(){ return value; }
 
   @Override
-  public void add(TextComponent component) {}
+  public void add(TextComponent component) {
+    throw new UnsupportedOperationException();
+  }
 
   @Override
   public String restore() {
@@ -31,7 +33,7 @@ public class SymbolLeaf implements TextComponent {
 
   @Override
   public List<TextComponent> getChildren() {
-    return null;
+    throw new UnsupportedOperationException();
   }
   
 }

@@ -1,13 +1,13 @@
-package org.infHandling;
+package org.handling;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import org.infHandling.composite.TextComponent;
-import org.infHandling.exception.HandlingException;
-import org.infHandling.reader.TextReader;
-import org.infHandling.reader.impl.TextReaderImpl;
-import org.infHandling.service.TextService;
-import org.infHandling.service.impl.TextServiceImpl;
+import org.handling.composite.TextComponent;
+import org.handling.exception.HandlingException;
+import org.handling.reader.TextReader;
+import org.handling.reader.impl.TextReaderImpl;
+import org.handling.service.TextService;
+import org.handling.service.impl.TextServiceImpl;
 
 public class Application {
   private static final Logger Log = LogManager.getLogger();

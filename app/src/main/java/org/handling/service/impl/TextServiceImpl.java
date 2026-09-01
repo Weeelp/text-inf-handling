@@ -1,4 +1,4 @@
-package org.infHandling.service.impl;
+package org.handling.service.impl;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -7,16 +7,16 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.infHandling.composite.TextComponent;
-import org.infHandling.composite.TextComponentType;
-import org.infHandling.composite.impl.TextComposite;
-import org.infHandling.exception.HandlingException;
-import org.infHandling.parser.TextParser;
-import org.infHandling.parser.impl.LexemeParserImpl;
-import org.infHandling.parser.impl.ParagraphParserImpl;
-import org.infHandling.parser.impl.SentenceParserImpl;
-import org.infHandling.parser.impl.TextParserImpl;
-import org.infHandling.service.TextService;
+import org.handling.composite.TextComponent;
+import org.handling.composite.TextComponentType;
+import org.handling.composite.impl.TextComposite;
+import org.handling.exception.HandlingException;
+import org.handling.parser.TextParser;
+import org.handling.parser.impl.LexemeParserImpl;
+import org.handling.parser.impl.ParagraphParserImpl;
+import org.handling.parser.impl.SentenceParserImpl;
+import org.handling.parser.impl.TextParserImpl;
+import org.handling.service.TextService;
 
 public class TextServiceImpl implements TextService {
 
@@ -36,7 +36,7 @@ public class TextServiceImpl implements TextService {
   }
 
   @Override
-  public TextComponent parseText(String text) throws HandlingException {
+  public TextComponent parseText(String text) {
     return parser.parse(text);
   }
 

@@ -1,11 +1,10 @@
-package org.infHandling.composite.impl;
+package org.handling.composite.impl;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import org.infHandling.composite.TextComponent;
-import org.infHandling.composite.TextComponentType;
-import org.infHandling.exception.HandlingException;
+import org.handling.composite.TextComponent;
+import org.handling.composite.TextComponentType;
 
 public class TextComposite implements TextComponent {
   public List<TextComponent> components = new ArrayList<>();
@@ -16,10 +15,7 @@ public class TextComposite implements TextComponent {
   }
 
   @Override
-  public void add(TextComponent component) throws HandlingException {
-    if (component == null) {
-      throw new HandlingException("Incorrect value: null");
-    }
+  public void add(TextComponent component) {
     components.add(component);
   }
 
